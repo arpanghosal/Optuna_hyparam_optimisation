@@ -45,10 +45,10 @@ def objective(trial):
     return accuracy
 
 # Create a study object for optimization
-study = optuna.create_study(direction="maximize")  # maximize accuracy
+study = optuna.create_study(direction="maximize") # maximize accuracy
 
 # Optimize the objective function
-study.optimize(objective, n_trials=500)  # You can adjust the number of trials
+study.optimize(objective, n_trials=500)           # Adjust no. of trials
 
 # Get the best hyperparameters
 best_params = study.best_params
